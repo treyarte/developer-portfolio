@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from 'react';
+import Link from 'next/link';
 import HeaderMobile from './HeaderMobile';
 import HamburgerBtn from './utils/HamburgerBtn';
 
@@ -29,13 +30,13 @@ export default function Header() {
             className="z-10 min-h-[var(--navbar-height)] bg-zinc-800 sticky top-0 flex items-center 
             sm:justify-around justify-between px-5 sm:px-0 backdrop-filter backdrop-blur-lg bg-opacity-30"
         >
-                <a className="z-[100] h-[40px] block z-" href="/">
+                <Link className="z-[100] h-[40px] block z-" href="/">
                     <img 
                         className="w-full h-full"
                         src="/static/images/logo.png" 
                         alt="logo" 
                     />
-                </a>                
+                </Link>
                 <nav className='flex'>
                     <ol className="md:list-decimal md:list-inside sm:flex flex-row items-center gap-x-10 hidden">
                         <li className='marker:text-portfolio-orange hover:text-portfolio-orange'>                        

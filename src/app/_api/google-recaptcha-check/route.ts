@@ -26,7 +26,7 @@ export async function POST(req:NextRequest) {
         const bodyJson = await req.json();    
         
         let ip =  req.headers.get("x-real-ip") || req.headers.get("x-forwarded-for") 
-                    || req.headers.get("client-ip") || req.ip;
+                    || req.headers.get("client-ip");
         
         console.info("IP ADDRESS", ip)    
         const token = bodyJson.token;

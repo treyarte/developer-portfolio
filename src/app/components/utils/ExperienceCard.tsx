@@ -32,7 +32,7 @@ export default function ExperienceCard(props:ExperienceCardProps) {
             <ul className="flex flex-wrap gap-2">
                 {
                     experience.skills.map(skill => (
-                        <ExperienceSkill name={skill} />
+                        <ExperienceSkill key={skill} name={skill} />
                     ))
                 }
             </ul>
