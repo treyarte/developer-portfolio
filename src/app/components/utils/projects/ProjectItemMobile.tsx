@@ -15,6 +15,8 @@ export default function ProjectItemMobile(props:ProjectItemProps) {
         technologies
     } = props.project;
 
+    const isRetiredFeedItGames = name === "Feed It Games" && !isLive;
+
     const createBgImg = () => {
         if(name === "My Droplist") {
             return `bg-mydroplist-web`
@@ -35,13 +37,12 @@ export default function ProjectItemMobile(props:ProjectItemProps) {
         <div className={`md:hidden ${createBgImg()} bg-cover rounded-md`}>
             <div className="min-h-[300px pt-14 z-[1] px-10 py-5 bg-zinc-800 rounded-md bg-opacity-80">
                 <div className="text-lg text-portfolio-orange">Featured Project</div>
-                <h4 className="text-2xl hover:text-portfolio-orange mb-5 w-fit inline-block">
-                    <a 
-                        href={projectLink}
-                        target="blank" aria-label={ariaLabel}
-                    >
-                        {name}
-                    </a>                    
+                <h4 className={`text-2xl ${isRetiredFeedItGames ? "" : "hover:text-portfolio-orange "}mb-5 w-fit inline-block`}>
+                    {isRetiredFeedItGames ? name : (
+                        <a href={projectLink} target="blank" aria-label={ariaLabel}>
+                            {name}
+                        </a>
+                    )}
                 </h4>
                 <p className="max-w-[500px] mb-5">
                     {description}

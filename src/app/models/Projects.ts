@@ -6,8 +6,8 @@ const Projects:ProjectType[] = [
     {
         name: "Feed It Games",
         job: "Personal",
-        description: `Feed It Games is a news aggregator for staying updated with the latest gaming news. The is aggregates articles from popular gaming websites into a personalized feed, allowing users to customize their experience by selecting their preferred sources and tags.`,
-        imgUrl: "/static/images/projects/feeditgames.PNG",
+        description: `A personalized gaming news feed I built with Next.js and MongoDB. Readers could choose which sources and tags to follow, and a C# Azure Functions pipeline fetched and stored new articles.`,
+        imgUrl: "/static/images/projects/feeditgames.png",
         altImgText: "Feed It Games Image",
         projectLink: "https://feeditgames.com",
         ariaLabel: "Feed It Games",
@@ -22,8 +22,8 @@ const Projects:ProjectType[] = [
             "Zod",
             "react-hook-form"
         ],
-        isLive: true,
-        isRepoLive: true
+        isLive: false,
+        isRepoLive: false
     },
     // {
     //     name: "CBIT Trainer Marketing Site",
