@@ -4,6 +4,7 @@ import { Inter } from 'next/font/google'
 import { Roboto } from 'next/font/google'
 import Script from 'next/script';
 import { Toaster } from "react-hot-toast";
+import { AppRouterCacheProvider } from "@mui/material-nextjs/v16-appRouter";
  
 const roboto = Roboto({
   weight: '400',
@@ -49,7 +50,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">   
         <Script async src='https://www.googletagmanager.com/gtag/js?id=G-HSF7PEYD0F'></Script>
-        <Script>
+        <Script id="google-analytics">
           {
             `        
             window.dataLayer = window.dataLayer || [];
@@ -61,11 +62,13 @@ export default function RootLayout({
           }
         </Script>
       <body className={`${roboto.className}  dark:bg-zinc-900`}>
-      <Toaster position="top-center"
-                        reverseOrder={false}
-                        toastOptions={toastConfiguration}
-                    />
-        {children}      
+        <AppRouterCacheProvider options={{ key: "css" }}>
+          <Toaster position="top-center"
+                   reverseOrder={false}
+                   toastOptions={toastConfiguration}
+          />
+          {children}
+        </AppRouterCacheProvider>
       </body>
     </html>
   )

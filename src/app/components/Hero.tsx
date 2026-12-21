@@ -39,7 +39,7 @@ export default function Hero() {
                   </li>
               </ul>            
             <h1 className={`text-center text-4xl`}>
-              Hello, I'm Trey, a <Typewriter listOfText={titles} /> <span className='md:hidden text-portfolio-orange'>Full&#8209;Stack Engineer.</span>
+              Hello, I&apos;m Trey, a <Typewriter listOfText={titles} /> <span className='md:hidden text-portfolio-orange'>Full&#8209;Stack Engineer.</span>
             </h1>
             
             <div className="container flex justify-center mt-12">

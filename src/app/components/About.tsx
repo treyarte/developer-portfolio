@@ -15,7 +15,7 @@ export default function About() {
                     Hi, my name is Treyvion Johnson. I am a Full-Stack developer in the Houston, TX area. I am currently employed at 
                     {" "}<a target="_blank" className="text-portfolio-orange underline hover:text-orange-300" href="https://www.bouncingpixel.com" aria-label="bouncing pixel link">Bouncing Pixel</a>, 
                     where I work closely with clients to develop user-friendly software solutions. I am also an avid gamer, 
-                    to the extent that in 2023, I began developing my own games using C# Unity. Whether it's game development or web development, 
+                    to the extent that in 2023, I began developing my own games using C# Unity. Whether it&apos;s game development or web development,
                     I take pleasure in exploring and refining my technical skills. Here are some technologies I enjoy working with:
                     </p>
                 </div>                   

@@ -15,7 +15,7 @@ export default function ExperienceSection() {
      */
     const createExperienceCardArr = () => { 
         return experienceList.map(exp => (
-            <ExperienceCard experience={exp}/>
+            <ExperienceCard key={`${exp.company}-${exp.jobTitle}`} experience={exp}/>
         ))
     }
 
